@@ -134,7 +134,7 @@ export default function ChatInput({
               return (
                 <div
                   key={`${file.name}-${idx}`}
-                  className="inline-flex items-center gap-1.5 rounded-2xl border border-[#3C4043] bg-[#282A2C] px-2.5 py-1 text-[11px] text-[#E3E3E3] sm:gap-2 sm:px-3 sm:py-1.5 sm:text-xs"
+                className="inline-flex items-center gap-1.5 rounded-2xl border border-[#3C4043] bg-[#282A2C] px-2.5 py-1 text-[11px] text-[#E3E3E3] sm:gap-2 sm:px-3 sm:py-1.5 sm:text-xs"
                 >
                   {isImg ? (
                     <ImageIcon className="h-3.5 w-3.5 shrink-0 text-[#C58AF9]" />
@@ -278,7 +278,7 @@ export default function ChatInput({
               onLockedClick={onLockedModelClick}
               dropDirection="up"
             />
-
+            
             <button
               type="button"
               onClick={toggleListening}

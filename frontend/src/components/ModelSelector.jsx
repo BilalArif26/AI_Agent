@@ -126,7 +126,7 @@ export default function ModelSelector({
 
       {open && (
         <div
-          className={`custom-scroll fixed inset-x-3 z-50 max-h-[60dvh] w-auto overflow-y-auto rounded-2xl border border-[#3C4043] bg-[#1E1F20] py-1.5 shadow-2xl animate-slide-up sm:absolute sm:inset-x-auto sm:right-0 sm:max-h-[380px] sm:w-80 ${
+          className={`min-w-[300px] custom-scroll fixed inset-x-3 z-50 max-h-[60dvh] w-auto overflow-y-auto rounded-2xl border border-[#3C4043] bg-[#1E1F20] py-1.5 shadow-2xl animate-slide-up sm:absolute sm:inset-x-auto sm:right-0 sm:max-h-[380px] sm:w-80 ${
             dropDirection === "up"
               ? "bottom-24 sm:bottom-full sm:mb-2"
               : "top-16 sm:top-full sm:mt-2"
