@@ -126,6 +126,11 @@ class Settings(BaseSettings):
 
 @lru_cache
 def get_settings() -> Settings:
+    import os
+    from pathlib import Path
+
     settings = Settings()
+    if os.getenv("VERCEL"):
+        settings.storage_dir = Path("/tmp/storage")
     settings.storage_dir.mkdir(parents=True, exist_ok=True)
     return settings
